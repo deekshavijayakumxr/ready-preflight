@@ -94,7 +94,7 @@ If the policy URL cannot be read (blocked, timeout, PDF, JavaScript-rendered), t
 Call the endpoint when a customer submits their brand details, before registering with TCR:
 
 ```ts
-const res = await fetch("https://YOUR-DEPLOYMENT.vercel.app/api/audit", {
+const res = await fetch("https://ready-preflight.vercel.app/api/audit", {
   method: "POST",
   headers: { "content-type": "application/json" },
   body: JSON.stringify({

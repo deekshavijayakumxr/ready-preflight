@@ -323,7 +323,7 @@ export default function Page() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [pasteOpen, setPasteOpen] = useState(false);
-  const [origin, setOrigin] = useState("https://your-deployment.vercel.app");
+  const [origin, setOrigin] = useState("https://ready-preflight.vercel.app");
   const resultsRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
