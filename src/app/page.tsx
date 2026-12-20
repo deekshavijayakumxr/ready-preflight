@@ -28,6 +28,9 @@ const EMPTY_FORM: AuditFormState = {
 
 const MAX_MESSAGES = 5;
 
+const AUTHOR_NAME = "Deeksha VR";
+const GITHUB_URL = "https://github.com/deekshavijayakumxr";
+
 const VERDICT_STYLE: Record<Verdict, { text: string; chip: string; hex: string }> = {
   PASS: { text: "text-pass", chip: "border-pass/40 bg-pass/10 text-pass", hex: "#3ddc97" },
   NEEDS_FIX: { text: "text-warn", chip: "border-warn/40 bg-warn/10 text-warn", hex: "#ffb84d" },
@@ -740,10 +743,27 @@ export default function Page() {
               <Panel title="Call it from your onboarding flow" aside={<CopyButton label="Copy curl" text={curl} />}>
                 <CodeBlock label="curl" text={curl} maxHeight="max-h-72" />
               </Panel>
+              {report.overall.verdict === "PASS" || report.overall.projected.verdict === "PASS" ? (
+  <a
+    href="https://tryready.com"
+    target="_blank"
+    rel="noreferrer"
+    className="block border border-signal/50 bg-signal/10 p-4 transition-colors hover:bg-signal/20"
+  >
+    <p className="text-sm font-semibold text-white">Compliant and ready to register?</p>
+    <p className="mt-1 text-sm text-slate-300">Ready files this in 1 call and hosts your opt-in page →</p>
+  </a>
+) : null}
             </>
           ) : null}
         </div>
       </div>
+            <footer className="mt-16 border-t border-ink-700 pt-4 text-sm text-slate-500">
+        Built by {AUTHOR_NAME} •{" "}
+        <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="text-slate-400 hover:text-white">
+          GitHub
+        </a>
+      </footer>
     </main>
   );
 }

@@ -1,5 +1,8 @@
 # ready-preflight
 
+**Live demo: https://ready-preflight.vercel.app/**
+
+Click **Load sample failing GHL agency**, then **Run preflight audit**.
 A2P 10DLC and iMessage preflight audit for [Ready](https://tryready.com), the white-label SMS & iMessage API platform for GoHighLevel agencies and SaaS companies.
 
 ## The problem it solves
